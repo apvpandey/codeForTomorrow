@@ -1,0 +1,43 @@
+
+HR Codes for Tomorrow
+3:04 PM (2 minutes ago)
+to me
+
+Hello Apoorv,
+Please find the task below:-
+
+Task: Weather Analytics API
+
+Note: Any free weather API (e.g., OpenWeatherMap, WeatherAPI)
+
+Task Description:
+Create an API that fetches the current temperature and forecast for a list of cities
+from a third-party weather API. It should also perform logic/aggregation such as
+average temperature of all cities, highest and lowest temperature, and identifying
+cities where temperature exceeds a given threshold. Uses database
+(MySQL/Postgres). Caching can be used (optional).
+
+Required Endpoints:
+1. POST /analytics/cities
+Input:
+{ "cities": ["London", "New York", "Tokyo"] }
+Output (aggregated data example):
+{
+"averageTemperature": 24.5,
+"highestTemperature": { "city": "Tokyo", "temp": 30 },
+"lowestTemperature": { "city": "London", "temp": 18 },
+"hotCities": ["Tokyo"]
+}
+
+2. GET /analytics/city/:name
+Fetch analytics for a single city including current temperature, min/max
+forecast for next 5 days, and any warning (e.g., temperature > 35°C).
+Tech Stack:
+Typescript + Node
+ NestJs
+ Postgresql / Mysql
+ Redis (optional)
+
+
+
+ c7c8e58a55a2e46c48c2db63272e2454
